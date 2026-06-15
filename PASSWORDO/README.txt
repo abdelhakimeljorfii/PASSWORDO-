@@ -1,4 +1,3 @@
-
 # password_do
 
 A simple Python-based password generator and manager tool for cybersecurity practice.
@@ -8,13 +7,13 @@ A simple Python-based password generator and manager tool for cybersecurity prac
 ## About the Project
 
 password_do is a beginner cybersecurity project built in Python.  
-It generates strong passwords based on user input and stores them in a local file for later use.
+It generates strong passwords based on user input and stores them in a local file.
 
 This project helps practice:
 - Python basics
 - File handling
 - Loops and strings
-- Command-line tools
+- Command-line usage
 - Basic cybersecurity concepts
 
 ---
@@ -23,7 +22,7 @@ This project helps practice:
 
 - Generate strong passwords using letters, symbols, and digits
 - Save passwords with website name
-- Display all saved passwords
+- Show saved passwords
 - Simple command-line interface
 
 ---
@@ -33,8 +32,8 @@ This project helps practice:
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/password_do.git
-cd password_do
+git clone https://github.com/abdelhakimeljorfii/PASSWORDO-.git
+cd PASSWORDO-
 
 Install dependencies:
 
@@ -71,9 +70,8 @@ rich
 pyfiglet
 Learning Purpose
 
-This project is made for learning cybersecurity basics and improving Python skills through practical development.
+This project is made for learning cybersecurity basics and improving Python skills through practice.
 
 Author
 
-ABDELHAKIM EL JORFI
-
+Abdelhakim El Jorfi
